@@ -1,0 +1,6 @@
+{
+  "name": "Countora",
+  "description": "Precision countdown and event management app for CBSE Class 12 board exams, personal milestones, home-screen widgets, and voice-guided AI photo editing.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

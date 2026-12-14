@@ -1,0 +1,16 @@
+<resources>
+    <string name="app_name">Countora</string>
+    <string name="widget_small_label">Countora · Small (1 Event)</string>
+    <string name="widget_small_desc">Compact single-event countdown showing days, hours, and minutes.</string>
+    <string name="widget_medium_label">Countora · Medium (2 Events)</string>
+    <string name="widget_medium_desc">Two vertically stacked upcoming countdown cards.</string>
+    <string name="widget_large_label">Countora · Large (4 Events)</string>
+    <string name="widget_large_desc">Four stacked countdown cards with distinct subtle accents.</string>
+    <string name="widget_xlarge_label">Countora · Extra-Large (6 Events)</string>
+    <string name="widget_xlarge_desc">Highlighted featured event plus five upcoming countdowns.</string>
+    <string name="nav_home">Home</string>
+    <string name="nav_exams">Exams</string>
+    <string name="nav_events">Events</string>
+    <string name="nav_widgets">Widgets</string>
+    <string name="nav_settings">Settings</string>
+</resources>
